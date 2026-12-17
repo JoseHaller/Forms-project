@@ -1,0 +1,138 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+
+}
+
+body {
+    display: flex;
+    min-height: 100vh;
+    font-family: sans-serif;
+}
+
+.sidebar {
+    width: 35%;
+    background-image: url("./images/background-image.jpg");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.logo-banner {
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20vh;
+    padding: 16px;
+    font-size: 5rem;
+    color: white;
+}
+
+.logo-banner img {
+    height: 100px;
+}
+.photo-credit {
+    color: white;
+    text-align: center;
+    font-size: 15px;
+    padding-bottom: 12px;
+}
+
+.content {
+    flex: 1;
+    background-color: #f9fafb;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.intro-text {
+    padding-left: 40px;
+    padding-bottom: 40px;
+    font-weight: bold;
+    font-size: 1.2rem;
+    max-width: 65ch;
+}
+
+.forms {
+    background-color: #ffffff;
+    padding: 24px 40px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+
+}
+fieldset {
+    max-width: 560px;
+    border: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.intro-text p + p { 
+    margin-top: 20px; 
+}
+
+.input-group {
+    display: flex;
+    flex-direction: column;
+    width: 250px;
+}
+
+legend {
+    width: 100%;
+    margin-bottom: 20px;
+    font-size: 20px;
+}
+label {
+    font-size: 0.75rem;
+    letter-spacing: 1px;
+    margin-bottom: 5px;
+    text-transform: uppercase;
+}
+input {
+    padding: 8px;
+    border: 1px solid #E5E7EB;
+    border-radius: 4px;
+}
+
+input:focus {
+    outline: none;
+    border-color: #2563eb;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+input:user-invalid {
+    border-color: #dc2626;
+}
+
+.submit-section {
+    padding-left: 40px;
+    padding-right: 40px;
+    padding-top: 30px;
+
+}
+
+button {
+    background-color: #596D48;
+    color: white;
+    padding: 12px 36px;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.login-link {
+    padding-left: 40px;
+    margin-top: 20px;
+}
+
+.login-link a {
+    color: #596D48;
+    text-decoration: none;
+    font-weight: bold;
+}
